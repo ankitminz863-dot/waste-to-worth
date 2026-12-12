@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2a">
+  <meta name="description" content="Turn everyday waste into something useful with WasteWala.">
+  <title>WasteWala — Waste to Worth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="WasteWala home">
+      <span class="brand-mark">♻</span>
+      <span>Waste<span class="brand-accent">Wala</span><small>WASTE TO WORTH</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#scanner">Waste Scanner</a>
+      <a href="#categories">Explore Ideas</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <div class="header-right">
+      <div class="points-pill"><span>🌱</span><span><b id="pts">120</b> eco points</span></div>
+      <button class="avatar" type="button" aria-label="User profile">U</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> SMALL ACTIONS. BIG IMPACT.</span>
+        <h1>Kachra nahi,<br><span>yeh toh khazana hai.</span></h1>
+        <p>Give everyday waste a second life. Discover simple, creative ways to turn things you throw away into things you'll love.</p>
+        <a class="primary-link" href="#scanner">Start reusing <span>↗</span></a>
+        <div class="hero-note"><span>🌍</span> Make reuse your first choice.</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a plant growing from a reused container">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <div class="plant-pot"><div class="plant-stem"></div><i class="leaf leaf-one"></i><i class="leaf leaf-two"></i><i class="leaf leaf-three"></i><div class="pot-rim"></div><div class="pot-body"><span>REUSE</span></div></div>
+        <span class="floating-tag tag-one">♻ REUSE</span>
+        <span class="floating-tag tag-two">🌱 GROW</span>
+        <span class="floating-tag tag-three">✨ REPEAT</span>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="Project highlights">
+      <div><strong>4+</strong><span>Waste categories</span></div>
+      <div><strong>12+</strong><span>Creative ideas</span></div>
+      <div><strong>1 planet</strong><span>Worth protecting</span></div>
+      <p>Every item deserves a second chance.</p>
+    </section>
+
+    
+<section class="section scanner-section" id="scanner">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">YOUR REUSE JOURNEY STARTS HERE</span>
+      <h2>What are we reusing today?</h2>
+    </div>
+    <p>Upload a photo and let Gemini AI discover its next purpose.</p>
+  </div>
+
+  <div class="scanner-layout">
+
+    <!-- UPLOAD PANEL -->
+    <div class="upload-panel">
+
+      <div class="panel-top">
+        <span class="panel-icon">⌁</span>
+        <span class="panel-label">AI WASTE SCANNER</span>
+        <span class="demo-badge">GEMINI AI</span>
+      </div>
+
+      <!-- IMAGE UPLOAD -->
+      <label class="drop-zone" for="file" id="dropZone">
+
+        <div class="upload-symbol">↑</div>
+
+        <strong>Drop your waste photo here</strong>
+
+        <span>or <u>browse files</u> from your device</span>
+
+        <small>JPG, PNG or WEBP · Maximum 10 MB</small>
+
+      </label>
+
+      <input
+        type="file"
+        id="file"
+        accept="image/jpeg,image/png,image/webp"
+        hidden
+      >
+
+      <!-- IMAGE PREVIEW -->
+      <div class="preview-wrap" id="previewWrap" hidden>
+
+        <div class="preview-heading">
+          <strong>Your uploaded image</strong>
+          <span class="preview-badge">PHOTO READY</span>
+        </div>
+
+        <img
+          id="preview"
+          src=""
+          alt="Preview of your uploaded waste item"
+        >
+
+        <div class="preview-info">
+          <span id="fileName">Image uploaded</span>
+
+          <button
+            type="button"
+            class="text-button"
+            id="removeImage"
+          >
+            Remove image
+          </button>
+        </div>
+
+      </div>
+
+      <!-- AI STATUS -->
+      <div class="ai-status" aria-live="polite">
+
+        <span class="status-dot"></span>
+
+        <p
+          class="upload-status"
+          id="scantext"
+          role="status"
+        >
+          Upload a photo to let Gemini AI identify your waste.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- INFORMATION PANEL -->
+    <aside class="scanner-tip">
+
+      <div class="tip-icon">💡</div>
+
+      <h3>Not sure where to start?</h3>
+
+      <p>
+        Simply upload a photo. Our AI will identify the likely
+        waste material and suggest creative reuse ideas.
+      </p>
+
+      <div class="tip-rule"></div>
+
+      <div class="tip-foot">
+        <span>♻</span>
+        Reuse first. Recycle responsibly.
+      </div>
+
+    </aside>
+
+  </div>
+
+</section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">PICK A MATERIAL</span><h2>Give it a new purpose.</h2></div>
+        <p>Tap a category to explore simple DIY possibilities.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" type="button" data-type="plastic"><span class="category-emoji">🧴</span><span class="category-name">Plastic bottles</span><span class="category-desc">Bottles & containers</span><span class="card-arrow">↗</span></button>
+        <button class="category-card" type="button" data-type="cardboard"><span class="category-emoji">📦</span><span class="category-name">Cardboard</span><span class="category-desc">Boxes & packaging</span><span class="card-arrow">↗</span></button>
+        <button class="category-card" type="button" data-type="cloth"><span class="category-emoji">👕</span><span class="category-name">Old clothes</span><span class="category-desc">Fabric & textiles</span><span class="card-arrow">↗</span></button>
+        <button class="category-card" type="button" data-type="glass"><span class="category-emoji">🫙</span><span class="category-name">Glass jars</span><span class="category-desc">Jars & containers</span><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section result-section" id="resultBox" hidden aria-live="polite">
+      <div class="result-heading"><div><span class="eyebrow">YOUR SECOND-LIFE IDEAS</span><h2 id="resultTitle">Creative reuse ideas</h2><p id="resultDesc"></p></div><span class="result-stamp">♻ WORTH<br>ANOTHER LIFE</span></div>
+      <div class="ideas-grid" id="ideas"></div>
+      <div class="result-actions">
+        <button class="primary-button" type="button" id="madeIt">✓ I made this <span>+50 points</span></button>
+        <button class="secondary-button" type="button" id="shareIdea">↗ Share this idea</button>
+      </div>
+      <p class="action-message" id="actionMessage" role="status"></p>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="section-heading centered-heading"><div><span class="eyebrow">THREE SIMPLE STEPS</span><h2>Waste less. Imagine more.</h2></div></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-emoji">📸</div><h3>Choose your waste</h3><p>Upload a photo and select the material you want to reuse.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-emoji">💡</div><h3>Find an idea</h3><p>Explore creative projects with simple instructions and materials.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-emoji">🌱</div><h3>Make it matter</h3><p>Create something useful and celebrate your eco-friendly action.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">♻</span><span>Waste<span class="brand-accent">Wala</span><small>WASTE TO WORTH</small></span></a><p>Kachra nahi, yeh toh khazana hai. <span>Made for a greener tomorrow 🌿</span></p></footer>
+
+<!-- DIY TUTORIAL POPUP -->
+<div class="tutorial-overlay" id="tutorialModal" hidden>
+
+  <div class="tutorial-box">
+
+    <button
+      type="button"
+      class="tutorial-close"
+      id="closeTutorial"
+      aria-label="Close tutorial"
+    >&times;</button>
+
+    <span class="eyebrow">YOUR DIY WORKSHOP</span>
+
+    <h2 id="tutorialTitle">How to make it</h2>
+
+    <p id="tutorialDescription">
+      Follow these simple steps.
+    </p>
+
+    <h3>🧰 Materials required</h3>
+    <ul id="tutorialMaterials"></ul>
+
+    <h3>📝 Step-by-step instructions</h3>
+    <ol id="tutorialSteps"></ol>
+
+    <div class="tutorial-safety">
+      <strong>⚠ Safety tip</strong>
+      <p id="tutorialSafety"></p>
+    </div>
+
+  </div>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
